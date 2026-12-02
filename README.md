@@ -21,4 +21,4 @@ export OPENAI_API_KEY=你的 key
 python main.py
 ```
 
-输入问题后按回车，输入 `exit` 退出。原始打包文件见 `multi_agent_mvp.zip`（2026-04-30 首次上传）。
+输入问题后按回车，输入 `exit` 退出。
